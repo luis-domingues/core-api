@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "CoreAPI.Api/1.0.0": {
+        "runtime": {
+          "CoreAPI.Api.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CoreAPI.Api/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

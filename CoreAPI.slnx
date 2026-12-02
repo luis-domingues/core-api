@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="compose.yaml" />
+  </Folder>
+  <Project Path="CoreAPI.Api/CoreAPI.Api.csproj" />
+  <Project Path="CoreAPI.Tests/CoreAPI.Tests.csproj" />
+</Solution>
